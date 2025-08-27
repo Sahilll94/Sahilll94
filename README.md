@@ -2,9 +2,9 @@
 
 ## About Me
 
-🎓 I'm currently a student at SRM University, Chennai, with a passion for computer science and self-development. I completed my class 12th with a focus on computer science and have been exploring various fields ever since.
+I'm currently a student at SRM University, Chennai, with a passion for computer science and self-development. I completed my class 12th with a focus on computer science and have been exploring various fields ever since.
 
-## 💼 Skills
+## Skills
 
 - **Self-development**
 - **Cloud Computing**: AWS.
@@ -12,11 +12,11 @@
 - **Machine Learning**: Python, Pandas, Numpy 
 - **Programming Languages**: Python, C, C++, JavaScript.
 
-## 🚀 Current Focus
+## Current Focus
 
 I'm currently diving deep into Web Development and sharpening my skills in Data Structures & Algorithms (DSA) using C++. I challenge myself with problem-solving tasks on platforms like LeetCode. Each day, I strive to learn new technologies, believing in continuous growth and learning as essential components of success.
 
-## 📫 Let's Connect!
+## Let's Connect!
 
 Feel free to reach out to me through:
 
@@ -33,7 +33,7 @@ Feel free to reach out to me through:
 - **GeeksForGeeks** : [Click Here - GeeksForGeeks](https://www.geeksforgeeks.org/user/sa_hilll94/)
 - **CodeStudio** : [Click Here - CodeStudio](https://www.naukri.com/code360/profile/Sahilll)
 
-## 📝 License
+## License
 This Readme.md is licensed under the terms of the MIT License. See the [LICENSE](LICENSE) file for details.
 
 
